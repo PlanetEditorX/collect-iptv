@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T07:27:54.524115+00:00",
+  "generated_at": "2026-12-09T06:26:46.966900+00:00",
   "region": "",
   "from_cache": false,
   "stats": {
-    "total": 5,
-    "ok": 3,
+    "total": 6,
+    "ok": 4,
     "fail": 2,
     "failed_ips": [
       "27.60.72.80",
@@ -26,19 +26,25 @@
       "m3u_api": "https://iptv.cqshushu.com/index.php?s=0QDHghiQPESpGnGsiVLe_A&t=multicast&channels=1&download=m3u"
     },
     {
+      "ip": "27.199.16.109",
+      "type": "重庆组播 重庆联通",
+      "channels": 167,
+      "m3u_api": "https://iptv.cqshushu.com/index.php?s=z19cbBoAYNN4usP6xHcxzA&t=multicast&channels=1&download=m3u"
+    },
+    {
       "ip": "113.188.165.104",
       "type": "重庆组播 重庆联通",
       "channels": 167,
       "m3u_api": "https://iptv.cqshushu.com/index.php?s=F9C-IBgqQ609Kfy6KgRZxQ&t=multicast&channels=1&download=m3u"
     }
   ],
-  "blacklisted": 288,
-  "merged_from_lines": 210,
+  "blacklisted": 384,
+  "merged_from_lines": 280,
   "categories": {
     "CCTV": 17,
     "卫视": 23,
     "地方台": 4,
     "其他": 26
   },
-  "processed_at": "2026-12-08T07:27:54.629089+00:00"
+  "processed_at": "2026-12-09T06:26:47.076776+00:00"
 }
