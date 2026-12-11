@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:12:25.055047+00:00",
+  "generated_at": "2026-12-11T11:26:15.867040+00:00",
   "region": "",
   "from_cache": false,
   "stats": {
@@ -14,16 +14,16 @@
   "total_channels": 70,
   "sources": [
     {
-      "ip": "27.24.215.188",
-      "type": "重庆组播 重庆联通",
-      "channels": 167,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=0QDHghiQPESpGnGsiVLe_A&t=multicast&channels=1&download=m3u"
-    },
-    {
       "ip": "27.84.73.47",
       "type": "重庆组播 重庆联通",
       "channels": 167,
       "m3u_api": "https://iptv.cqshushu.com/index.php?s=XBg1uz6ZOLTpASg8zko6uQ&t=multicast&channels=1&download=m3u"
+    },
+    {
+      "ip": "27.24.215.188",
+      "type": "重庆组播 重庆联通",
+      "channels": 167,
+      "m3u_api": "https://iptv.cqshushu.com/index.php?s=0QDHghiQPESpGnGsiVLe_A&t=multicast&channels=1&download=m3u"
     },
     {
       "ip": "27.199.16.109",
@@ -46,5 +46,5 @@
     "地方台": 4,
     "其他": 26
   },
-  "processed_at": "2026-12-10T10:12:25.150477+00:00"
+  "processed_at": "2026-12-11T11:26:15.953713+00:00"
 }
