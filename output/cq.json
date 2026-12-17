@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:43:33.891217+00:00",
+  "generated_at": "2026-12-17T02:03:07.941549+00:00",
   "region": "",
   "from_cache": false,
   "stats": {
@@ -10,6 +10,12 @@
   },
   "total_channels": 199,
   "sources": [
+    {
+      "ip": "113.128.99.16",
+      "type": "重庆组播 重庆电信",
+      "channels": 340,
+      "m3u_api": "https://iptv.cqshushu.com/index.php?s=JSJj-LjYG5fYmlb1JXSQBA&t=multicast&channels=1&download=m3u"
+    },
     {
       "ip": "106.145.125.186",
       "type": "重庆组播 重庆电信",
@@ -29,22 +35,16 @@
       "m3u_api": "https://iptv.cqshushu.com/index.php?s=UiSoCcoYTEkdNAAf5UqWaw&t=multicast&channels=1&download=m3u"
     },
     {
-      "ip": "27.118.75.69",
-      "type": "重庆组播 重庆联通",
-      "channels": 167,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=V5O1ewz6WxdCxk7RewAKeA&t=multicast&channels=1&download=m3u"
-    },
-    {
       "ip": "27.239.210.22",
       "type": "重庆组播 重庆联通",
       "channels": 167,
       "m3u_api": "https://iptv.cqshushu.com/index.php?s=XEYGw49s8aATcAnJyLATLQ&t=multicast&channels=1&download=m3u"
     },
     {
-      "ip": "jjenformat.scanflove.com",
-      "type": "重庆组播 重庆电信",
-      "channels": 340,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=KPq9kvAplC2BMi3qjwyj_fMyeoFy08CD318KZZ-nso0&t=multicast&channels=1&download=m3u"
+      "ip": "27.118.75.69",
+      "type": "重庆组播 重庆联通",
+      "channels": 167,
+      "m3u_api": "https://iptv.cqshushu.com/index.php?s=V5O1ewz6WxdCxk7RewAKeA&t=multicast&channels=1&download=m3u"
     }
   ],
   "blacklisted": 771,
@@ -55,5 +55,5 @@
     "地方台": 14,
     "其他": 93
   },
-  "processed_at": "2026-12-16T09:43:33.985081+00:00"
+  "processed_at": "2026-12-17T02:03:08.025736+00:00"
 }
