@@ -1,55 +1,45 @@
 {
-  "generated_at": "2026-12-19T01:02:20.087028+00:00",
+  "generated_at": "2026-12-22T03:04:02.921719+00:00",
   "region": "",
   "from_cache": false,
   "stats": {
     "total": 6,
-    "ok": 5,
-    "fail": 1,
+    "ok": 3,
+    "fail": 3,
     "failed_ips": [
-      "113.128.99.16"
+      "27.198.235.190",
+      "113.128.99.16",
+      "106.145.125.186"
     ]
   },
   "total_channels": 199,
   "sources": [
     {
-      "ip": "106.145.125.186",
+      "ip": "106.44.125.54",
       "type": "重庆组播 重庆电信",
       "channels": 340,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=IYQZSZFT34lLEYiIUNKsBQ&t=multicast&channels=1&download=m3u"
+      "m3u_api": "https://iptv.cqshushu.com/index.php?s=yp-sSx9xqS2tEK3JSijttw&t=multicast&channels=1&download=m3u"
     },
     {
-      "ip": "14.198.200.10",
-      "type": "重庆重庆组播 重庆电信",
-      "channels": 340,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=gRgt2gjpZkvYcuF5bWmyQg&t=multicast&channels=1&download=m3u"
-    },
-    {
-      "ip": "27.74.62.52",
+      "ip": "27.77.234.157",
       "type": "重庆组播 重庆联通",
       "channels": 167,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=UiSoCcoYTEkdNAAf5UqWaw&t=multicast&channels=1&download=m3u"
+      "m3u_api": "https://iptv.cqshushu.com/index.php?s=TtGaCHDl7fY4z449Y0TMyQ&t=multicast&channels=1&download=m3u"
     },
     {
-      "ip": "27.118.75.69",
+      "ip": "27.148.187.223",
       "type": "重庆组播 重庆联通",
       "channels": 167,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=V5O1ewz6WxdCxk7RewAKeA&t=multicast&channels=1&download=m3u"
-    },
-    {
-      "ip": "27.239.210.22",
-      "type": "重庆组播 重庆联通",
-      "channels": 167,
-      "m3u_api": "https://iptv.cqshushu.com/index.php?s=XEYGw49s8aATcAnJyLATLQ&t=multicast&channels=1&download=m3u"
+      "m3u_api": "https://iptv.cqshushu.com/index.php?s=Lz1FzC3MN_b_Gq8NcSEhDA&t=multicast&channels=1&download=m3u"
     }
   ],
-  "blacklisted": 0,
-  "merged_from_lines": 199,
+  "blacklisted": 353,
+  "merged_from_lines": 319,
   "categories": {
     "CCTV": 41,
     "卫视": 51,
     "地方台": 14,
     "其他": 93
   },
-  "processed_at": "2026-12-21T00:56:39.232160+00:00"
+  "processed_at": "2026-12-22T03:04:03.009245+00:00"
 }
