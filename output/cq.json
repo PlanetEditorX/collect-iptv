@@ -33,13 +33,13 @@
       "m3u_api": "https://iptv.cqshushu.com/index.php?s=Lz1FzC3MN_b_Gq8NcSEhDA&t=multicast&channels=1&download=m3u"
     }
   ],
-  "blacklisted": 418,
-  "merged_from_lines": 428,
+  "blacklisted": 0,
+  "merged_from_lines": 199,
   "categories": {
     "CCTV": 41,
     "卫视": 51,
     "地方台": 14,
     "其他": 93
   },
-  "processed_at": "2026-12-24T02:16:09.771777+00:00"
+  "processed_at": "2026-12-25T02:11:04.829373+00:00"
 }
